@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Přepis hovorů pro Catsone",
+  "description": "Aplikace pro živý přepis telefonních hovorů a jejich uložení do systému Catsone.com jako textový soubor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
